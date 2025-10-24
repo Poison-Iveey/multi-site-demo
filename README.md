@@ -3,7 +3,7 @@
 
 This project demonstrates how to host and manage multiple static websites on a single server using NGINX as a reverse proxy and load balancer.
 Each website runs independently on its own local port, served by a lightweight Python HTTP server, while NGINX distributes and manages incoming traffic, 
-ensuring efficient routing and scalability.
+ensuring efficient routing and scalability.NGINX listens on port 80 and routes client requests to these backend servers (8001 and 8002) efficiently.
 The project also includes a version-controlled workflow (using Git & GitHub) and uses Tooplate HTML templates as the front-end designs for each site.
 
                                                      🎯 Aim
